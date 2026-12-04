@@ -1,11 +1,11 @@
 {
   "dataset": "lotto649.appended-verified.v2",
   "source_site": "https://2019.biga.com.tw/",
-  "cutoff": "2026-11-13",
+  "cutoff": "2026-12-04",
   "downloaded_at_utc": "2026-11-07T19:15:12.852043+00:00",
-  "total_draws": 2499,
+  "total_draws": 2505,
   "first_draw_id": 93000001,
-  "last_draw_id": 115000105,
+  "last_draw_id": 115000111,
   "id_rule": "ROC year * 1,000,000 + annual sequence; raw 6-digit source IDs expanded",
   "history_format": "L649HIS1, <II7B: id, YYYYMMDD, 6 sorted numbers, bonus",
   "image_format": "L649IMG2, <I49B: id and six-hot 7x7 bitmap",
@@ -159,19 +159,19 @@
     "2023": 116,
     "2024": 118,
     "2025": 118,
-    "2026": 105
+    "2026": 111
   },
   "files": {
     "lotto649_history_v1.bin": {
-      "bytes": 37501,
-      "sha256": "b82414583fb0f7d265897e0ee32f0e2890eed60516035445bcf83d082569b8a7"
+      "bytes": 37591,
+      "sha256": "f71fa88739ddcb98bbd139323195568a7ae0590446ab776f69f45b76def22a39"
     },
     "lotto649_images_v2.bin": {
-      "bytes": 132463,
-      "sha256": "1022e946817e9350a06a53816088012ef18ff0f500b182d011bfaf69b9fe4905"
+      "bytes": 132781,
+      "sha256": "6fd12a65a3e7770b61980e3d3fea9d97192652124a22731fd52cbcef2798d3d9"
     }
   },
-  "limitations": "First 2497 draws retain original Biga snapshot; #115000104 corroborated by CNA and H8 (not operator-direct); #115000105 CTBC official result cross-checked with dated CNA publication. Source URLs alone are not archived independent publisher page evidence for prospective statistical scoring.",
+  "limitations": "First 2497 draws retain original Biga snapshot; #115000104 corroborated by CNA and H8 (not operator-direct); #115000105 CTBC official result cross-checked with dated CNA publication. Source URLs alone are not archived independent publisher page evidence for prospective statistical scoring. Draws #115000106–111 cross-checked on 2026-12-04 against public sources; operator-direct historical verification pending.",
   "original_source_snapshot": {
     "dataset": "lotto649.single-source.biga.v1",
     "cutoff": "2026-11-06",
@@ -228,6 +228,150 @@
           "name": "Central News Agency",
           "url": "https://www.cna.com.tw/news/ahel/202611130302.aspx",
           "published_at_local": "2026-11-13 20:55 Asia/Taipei"
+        }
+      ]
+    },
+    {
+      "draw_id": 115000106,
+      "date": "2026-11-17",
+      "main": [
+        3,
+        14,
+        15,
+        23,
+        43,
+        48
+      ],
+      "bonus": 18,
+      "source_status": "CORROBORATED_BY_PUBLIC_NON_OFFICIAL_SOURCES",
+      "sources": [
+        {
+          "name": "Lottery Arclink historical results",
+          "url": "https://lotto.arclink.com.tw/Lotto49List.html"
+        },
+        {
+          "name": "Lottery.com.tw historical results",
+          "url": "https://api.lottery.com.tw/bl?c=list"
+        }
+      ]
+    },
+    {
+      "draw_id": 115000107,
+      "date": "2026-11-20",
+      "main": [
+        1,
+        2,
+        4,
+        12,
+        16,
+        38
+      ],
+      "bonus": 44,
+      "source_status": "CORROBORATED_BY_PUBLIC_NON_OFFICIAL_SOURCES",
+      "sources": [
+        {
+          "name": "Lottery Arclink historical results",
+          "url": "https://lotto.arclink.com.tw/Lotto49List.html"
+        },
+        {
+          "name": "Lottery.com.tw historical results",
+          "url": "https://api.lottery.com.tw/bl?c=list"
+        }
+      ]
+    },
+    {
+      "draw_id": 115000108,
+      "date": "2026-11-24",
+      "main": [
+        10,
+        11,
+        23,
+        24,
+        33,
+        42
+      ],
+      "bonus": 40,
+      "source_status": "CORROBORATED_BY_PUBLIC_NON_OFFICIAL_SOURCES",
+      "sources": [
+        {
+          "name": "Lottery Arclink historical results",
+          "url": "https://lotto.arclink.com.tw/Lotto49List.html"
+        },
+        {
+          "name": "Lottery.com.tw historical results",
+          "url": "https://api.lottery.com.tw/bl?c=list"
+        }
+      ]
+    },
+    {
+      "draw_id": 115000109,
+      "date": "2026-11-27",
+      "main": [
+        11,
+        20,
+        27,
+        32,
+        37,
+        47
+      ],
+      "bonus": 30,
+      "source_status": "CORROBORATED_BY_PUBLIC_NON_OFFICIAL_SOURCES",
+      "sources": [
+        {
+          "name": "Lottery Arclink historical results",
+          "url": "https://lotto.arclink.com.tw/Lotto49List.html"
+        },
+        {
+          "name": "Lottery.com.tw historical results",
+          "url": "https://api.lottery.com.tw/bl?c=list"
+        }
+      ]
+    },
+    {
+      "draw_id": 115000110,
+      "date": "2026-12-01",
+      "main": [
+        8,
+        27,
+        32,
+        35,
+        40,
+        42
+      ],
+      "bonus": 26,
+      "source_status": "CORROBORATED_BY_PUBLIC_NON_OFFICIAL_SOURCES",
+      "sources": [
+        {
+          "name": "Lottery Arclink historical results",
+          "url": "https://lotto.arclink.com.tw/Lotto49List.html"
+        },
+        {
+          "name": "Lottery.com.tw historical results",
+          "url": "https://api.lottery.com.tw/bl?c=list"
+        }
+      ]
+    },
+    {
+      "draw_id": 115000111,
+      "date": "2026-12-04",
+      "main": [
+        13,
+        18,
+        27,
+        28,
+        35,
+        42
+      ],
+      "bonus": 44,
+      "source_status": "CORROBORATED_BY_PUBLIC_NON_OFFICIAL_SOURCES",
+      "sources": [
+        {
+          "name": "Lottery Arclink historical results",
+          "url": "https://lotto.arclink.com.tw/Lotto49List.html"
+        },
+        {
+          "name": "Central News Agency",
+          "url": "https://www.cna.com.tw/news/ahel/202612040286.aspx"
         }
       ]
     }
