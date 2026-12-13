@@ -1,11 +1,11 @@
 {
   "dataset": "lotto649.appended-verified.v2",
   "source_site": "https://2019.biga.com.tw/",
-  "cutoff": "2026-12-04",
+  "cutoff": "2026-12-11",
   "downloaded_at_utc": "2026-11-07T19:15:12.852043+00:00",
-  "total_draws": 2505,
+  "total_draws": 2507,
   "first_draw_id": 93000001,
-  "last_draw_id": 115000111,
+  "last_draw_id": 115000113,
   "id_rule": "ROC year * 1,000,000 + annual sequence; raw 6-digit source IDs expanded",
   "history_format": "L649HIS1, <II7B: id, YYYYMMDD, 6 sorted numbers, bonus",
   "image_format": "L649IMG2, <I49B: id and six-hot 7x7 bitmap",
@@ -159,19 +159,19 @@
     "2023": 116,
     "2024": 118,
     "2025": 118,
-    "2026": 111
+    "2026": 113
   },
   "files": {
     "lotto649_history_v1.bin": {
-      "bytes": 37591,
-      "sha256": "f71fa88739ddcb98bbd139323195568a7ae0590446ab776f69f45b76def22a39"
+      "bytes": 37621,
+      "sha256": "c66f33d91efaa6a5ac427b098ab3fae4a4adcd065db48499650464266138dd07"
     },
     "lotto649_images_v2.bin": {
-      "bytes": 132781,
-      "sha256": "6fd12a65a3e7770b61980e3d3fea9d97192652124a22731fd52cbcef2798d3d9"
+      "bytes": 132887,
+      "sha256": "a81be797f86b392c3dd2f7346f46e2e36099efbca83a5015dcdde784ddac5fe0"
     }
   },
-  "limitations": "First 2497 draws retain original Biga snapshot; #115000104 corroborated by CNA and H8 (not operator-direct); #115000105 CTBC official result cross-checked with dated CNA publication. Source URLs alone are not archived independent publisher page evidence for prospective statistical scoring. Draws #115000106–111 cross-checked on 2026-12-04 against public sources; operator-direct historical verification pending.",
+  "limitations": "First 2497 draws retain original Biga snapshot; #115000104 corroborated by CNA and H8 (not operator-direct); #115000105 CTBC official result cross-checked with dated CNA publication. Source URLs alone are not archived independent publisher page evidence for prospective statistical scoring. Draws #115000106–111 cross-checked on 2026-12-04 against public sources; operator-direct historical verification pending. #112 independently cross-checked against public archives on 2026-12-13; #113 operator-direct CTBC and CNA verified on 2026-12-13.",
   "original_source_snapshot": {
     "dataset": "lotto649.single-source.biga.v1",
     "cutoff": "2026-11-06",
@@ -372,6 +372,55 @@
         {
           "name": "Central News Agency",
           "url": "https://www.cna.com.tw/news/ahel/202612040286.aspx"
+        }
+      ]
+    },
+    {
+      "draw_id": 115000112,
+      "date": "2026-12-08",
+      "main": [
+        7,
+        12,
+        13,
+        40,
+        44,
+        45
+      ],
+      "bonus": 33,
+      "source_status": "CORROBORATED_BY_PUBLIC_NON_OFFICIAL_SOURCES",
+      "sources": [
+        {
+          "name": "Lottery historical results",
+          "url": "https://api.lottery.com.tw/bl?c=list"
+        },
+        {
+          "name": "Top Lottery",
+          "url": "https://top-lottery.com/open/big/115000112"
+        }
+      ]
+    },
+    {
+      "draw_id": 115000113,
+      "date": "2026-12-11",
+      "main": [
+        8,
+        21,
+        25,
+        39,
+        48,
+        49
+      ],
+      "bonus": 38,
+      "source_status": "OFFICIAL_CTBC_AND_INDEPENDENTLY_CORROBORATED",
+      "sources": [
+        {
+          "name": "CTBC official results",
+          "url": "https://lotto.ctbcbank.com/result_all.htm",
+          "verified_at_local": "2026-12-13 Asia/Taipei"
+        },
+        {
+          "name": "CNA",
+          "url": "https://www.cna.com.tw/news/ahel/202612110271.aspx"
         }
       ]
     }
