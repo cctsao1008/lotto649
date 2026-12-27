@@ -1,11 +1,11 @@
 {
   "dataset": "lotto649.appended-verified.v2",
   "source_site": "https://2019.biga.com.tw/",
-  "cutoff": "2026-12-11",
+  "cutoff": "2026-12-25",
   "downloaded_at_utc": "2026-11-07T19:15:12.852043+00:00",
-  "total_draws": 2507,
+  "total_draws": 2511,
   "first_draw_id": 93000001,
-  "last_draw_id": 115000113,
+  "last_draw_id": 115000117,
   "id_rule": "ROC year * 1,000,000 + annual sequence; raw 6-digit source IDs expanded",
   "history_format": "L649HIS1, <II7B: id, YYYYMMDD, 6 sorted numbers, bonus",
   "image_format": "L649IMG2, <I49B: id and six-hot 7x7 bitmap",
@@ -159,19 +159,19 @@
     "2023": 116,
     "2024": 118,
     "2025": 118,
-    "2026": 113
+    "2026": 117
   },
   "files": {
     "lotto649_history_v1.bin": {
-      "bytes": 37621,
-      "sha256": "c66f33d91efaa6a5ac427b098ab3fae4a4adcd065db48499650464266138dd07"
+      "bytes": 37681,
+      "sha256": "301e7e8ea306ffc74d0d947101852283436855e4bf65daba6c7f03045450f59d"
     },
     "lotto649_images_v2.bin": {
-      "bytes": 132887,
-      "sha256": "a81be797f86b392c3dd2f7346f46e2e36099efbca83a5015dcdde784ddac5fe0"
+      "bytes": 133099,
+      "sha256": "a820a78355a2ce7e689976d1cc26cfcd820e5a6d4d5cc720df87a60715ec6041"
     }
   },
-  "limitations": "First 2497 draws retain original Biga snapshot; #115000104 corroborated by CNA and H8 (not operator-direct); #115000105 CTBC official result cross-checked with dated CNA publication. Source URLs alone are not archived independent publisher page evidence for prospective statistical scoring. Draws #115000106–111 cross-checked on 2026-12-04 against public sources; operator-direct historical verification pending. #112 independently cross-checked against public archives on 2026-12-13; #113 operator-direct CTBC and CNA verified on 2026-12-13.",
+  "limitations": "First 2497 draws retain original Biga snapshot; #115000104 corroborated by CNA and H8 (not operator-direct); #115000105 CTBC official result cross-checked with dated CNA publication. Source URLs alone are not archived independent publisher page evidence for prospective statistical scoring. Draws #115000106–111 cross-checked on 2026-12-04 against public sources; operator-direct historical verification pending. #112 independently cross-checked against public archives on 2026-12-13; #113 operator-direct CTBC and CNA verified on 2026-12-13. #115000114–116 cross-checked against public archives on 2026-12-27; operator-direct historical results not re-fetched in this update. #115000117 directly confirmed against CTBC official announcement and public archives on 2026-12-27.",
   "original_source_snapshot": {
     "dataset": "lotto649.single-source.biga.v1",
     "cutoff": "2026-11-06",
@@ -421,6 +421,135 @@
         {
           "name": "CNA",
           "url": "https://www.cna.com.tw/news/ahel/202612110271.aspx"
+        }
+      ]
+    },
+    {
+      "draw_id": 115000114,
+      "date": "2026-12-15",
+      "main": [
+        3,
+        28,
+        31,
+        32,
+        45,
+        47
+      ],
+      "bonus": 12,
+      "source_status": "CORROBORATED_BY_PUBLIC_NON_OFFICIAL_SOURCES",
+      "sources": [
+        {
+          "name": "Biga historical draw archive",
+          "url": "https://rk.biga.com.tw/ARCHIVE/DRAWDATA/PAGINATION/ZP/biglottoresultlist",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
+        },
+        {
+          "name": "Cake historical draw archive",
+          "url": "https://www.cake.idv.tw/lottery?a=history&g=BigLotto&gnum=115000115",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
+        },
+        {
+          "name": "Lottery.com.tw results archive",
+          "url": "https://api.lottery.com.tw/bl?c=list",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
+        }
+      ]
+    },
+    {
+      "draw_id": 115000115,
+      "date": "2026-12-18",
+      "main": [
+        4,
+        8,
+        26,
+        40,
+        48,
+        49
+      ],
+      "bonus": 1,
+      "source_status": "CORROBORATED_BY_PUBLIC_NON_OFFICIAL_SOURCES",
+      "sources": [
+        {
+          "name": "Biga historical draw archive",
+          "url": "https://rk.biga.com.tw/ARCHIVE/DRAWDATA/PAGINATION/ZP/biglottoresultlist",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
+        },
+        {
+          "name": "Cake historical draw archive",
+          "url": "https://www.cake.idv.tw/lottery?a=history&g=BigLotto&gnum=115000115",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
+        },
+        {
+          "name": "Lottery.com.tw results archive",
+          "url": "https://api.lottery.com.tw/bl?c=list",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
+        }
+      ]
+    },
+    {
+      "draw_id": 115000116,
+      "date": "2026-12-22",
+      "main": [
+        6,
+        10,
+        17,
+        28,
+        30,
+        33
+      ],
+      "bonus": 35,
+      "source_status": "CORROBORATED_BY_PUBLIC_NON_OFFICIAL_SOURCES",
+      "sources": [
+        {
+          "name": "Biga historical draw archive",
+          "url": "https://rk.biga.com.tw/ARCHIVE/DRAWDATA/PAGINATION/ZP/biglottoresultlist",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
+        },
+        {
+          "name": "Cake historical draw archive",
+          "url": "https://www.cake.idv.tw/lottery?a=history&g=BigLotto&gnum=115000115",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
+        },
+        {
+          "name": "Lottery.com.tw results archive",
+          "url": "https://api.lottery.com.tw/bl?c=list",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
+        }
+      ]
+    },
+    {
+      "draw_id": 115000117,
+      "date": "2026-12-25",
+      "main": [
+        7,
+        9,
+        13,
+        20,
+        32,
+        43
+      ],
+      "bonus": 37,
+      "source_status": "OFFICIAL_CTBC_AND_INDEPENDENTLY_CORROBORATED",
+      "sources": [
+        {
+          "name": "CTBC official results",
+          "url": "https://lotto.ctbcbank.com/result_all.htm",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
+        },
+        {
+          "name": "Biga historical draw archive",
+          "url": "https://rk.biga.com.tw/ARCHIVE/DRAWDATA/PAGINATION/ZP/biglottoresultlist",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
+        },
+        {
+          "name": "Cake historical draw archive",
+          "url": "https://www.cake.idv.tw/lottery?a=history&g=BigLotto&gnum=115000115",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
+        },
+        {
+          "name": "Lottery.com.tw results archive",
+          "url": "https://api.lottery.com.tw/bl?c=list",
+          "verified_at_local": "2026-12-27 Asia/Taipei"
         }
       ]
     }
